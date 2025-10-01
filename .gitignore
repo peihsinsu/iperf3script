@@ -1,0 +1,59 @@
+# Build artifacts
+build/
+dist/
+bin/
+*.exe
+*.out
+
+# Logs
+logs/*.log
+*.log
+
+# Test results
+results/*.json
+results/*.csv
+results/*.txt
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+.Trash-*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project specific
+progress.md
+progress.archive.md
+.claude/cache/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Runtime
+*.pid
+*.sock
+
+# Archives
+*.tar
+*.tar.gz
+*.zip
+*.rar
